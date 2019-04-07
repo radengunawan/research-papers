@@ -14,6 +14,7 @@
 
 """Module for dlib-based alignment."""
 
+import utils.session
 import cv2
 import dlib
 import numpy as np
